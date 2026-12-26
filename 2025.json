@@ -1,0 +1,111 @@
+{
+  "federal": {
+    "year": 2025,
+    "sources": [
+      "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jan-120th-edition-effective-january-1-2025/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+      "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-121st-edition-effective-july-1-2025/t4127-jul-payroll-deductions-formulas.html"
+    ],
+    "brackets": [
+      {"over": 0, "rate": 0.145},
+      {"over": 57375, "rate": 0.205},
+      {"over": 114750, "rate": 0.26},
+      {"over": 177882, "rate": 0.29},
+      {"over": 253414, "rate": 0.33}
+    ],
+    "bpa_max": 16129,
+    "bpa_min": 14538,
+    "canada_employment_amount": 1471,
+    "quebec_abatement": 0.165
+  },
+  "ontario": {
+    "year": 2025,
+    "sources": [
+      "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+      "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jan-120th-edition-effective-january-1-2025/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+      "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-121st-edition-effective-july-1-2025/t4127-jul-payroll-deductions-formulas.html"
+    ],
+    "brackets": [
+      {"over": 0, "rate": 0.0505},
+      {"over": 52886, "rate": 0.0915},
+      {"over": 105775, "rate": 0.1116},
+      {"over": 150000, "rate": 0.1216},
+      {"over": 220000, "rate": 0.1316}
+    ],
+    "bpa": 12747,
+    "surtax": [
+      {"over": 5710, "rate": 0.2},
+      {"over": 7307, "rate": 0.36}
+    ],
+    "tax_reduction_amount": 294,
+    "health_premium": [
+      {"over": 20000, "base": 0, "rate": 0.06, "max": 300},
+      {"over": 36000, "base": 300, "rate": 0.06, "max": 450},
+      {"over": 48000, "base": 450, "rate": 0.25, "max": 600},
+      {"over": 72000, "base": 600, "rate": 0.25, "max": 750},
+      {"over": 200000, "base": 750, "rate": 0.25, "max": 900}
+    ]
+  },
+  "quebec": {
+    "year": 2025,
+    "sources": [
+      "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTFR_RegimeImpot2026.pdf",
+      "https://www.revenuquebec.ca/fr/citoyens/declaration-de-revenus/produire-votre-declaration-de-revenus/taux-dimposition/",
+      "https://www.revenuquebec.ca/fr/citoyens/declaration-de-revenus/produire-votre-declaration-de-revenus/comment-remplir-votre-declaration-de-revenus/aide-par-ligne/201-a-260-revenu-net/ligne-201/"
+    ],
+    "brackets": [
+      {"over": 0, "rate": 0.14},
+      {"over": 53255, "rate": 0.19},
+      {"over": 106495, "rate": 0.24},
+      {"over": 129590, "rate": 0.2575}
+    ],
+    "bpa": 18571,
+    "worker_deduction_rate": 0.06,
+    "worker_deduction_max": 1420
+  },
+  "cpp": {
+    "year": 2025,
+    "sources": [
+      "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/rc381/rc381-fill-25e.pdf",
+      "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html"
+    ],
+    "base_rate": 0.0495,
+    "first_additional_rate": 0.01,
+    "second_additional_rate": 0.04,
+    "basic_exemption": 3500,
+    "ympe": 71300,
+    "yampe": 81200
+  },
+  "qpp": {
+    "year": 2025,
+    "sources": [
+      "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/rc381/rc381-fill-25e.pdf",
+      "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jul-121st-edition-effective-july-1-2025/t4127-jul-payroll-deductions-formulas.html"
+    ],
+    "base_rate": 0.054,
+    "first_additional_rate": 0.01,
+    "second_additional_rate": 0.04,
+    "basic_exemption": 3500,
+    "ympe": 71300,
+    "yampe": 81200
+  },
+  "ei": {
+    "year": 2025,
+    "sources": [
+      "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+    ],
+    "rate": 0.0164,
+    "quebec_rate": 0.0131,
+    "max_insurable": 65700
+  },
+  "qpip": {
+    "year": 2025,
+    "sources": [
+      "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/administrer-gerer/embauche-gestion-personnel/assurance-parentale/taux-cotisations",
+      "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/administrer-gerer/embauche-gestion-personnel/assurance-parentale/revenu-maximal-assurable"
+    ],
+    "rate": 0.00494,
+    "max_insurable": 98000
+  }
+}

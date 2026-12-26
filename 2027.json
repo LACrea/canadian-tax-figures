@@ -1,0 +1,106 @@
+{
+  "federal": {
+    "year": 2027,
+    "sources": [
+      "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html"
+    ],
+    "brackets": [
+      {"over": 0, "rate": 0.14},
+      {"over": 60044, "rate": 0.205},
+      {"over": 120088, "rate": 0.26},
+      {"over": 186157, "rate": 0.29},
+      {"over": 265203, "rate": 0.33}
+    ],
+    "bpa_max": 16879,
+    "bpa_min": 15214,
+    "canada_employment_amount": 1540,
+    "quebec_abatement": 0.165
+  },
+  "ontario": {
+    "year": 2027,
+    "sources": [
+      "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html"
+    ],
+    "brackets": [
+      {"over": 0, "rate": 0.0505},
+      {"over": 55023, "rate": 0.0915},
+      {"over": 110049, "rate": 0.1116},
+      {"over": 150000, "rate": 0.1216},
+      {"over": 220000, "rate": 0.1316}
+    ],
+    "bpa": 13261,
+    "surtax": [
+      {"over": 5940, "rate": 0.2},
+      {"over": 7603, "rate": 0.36}
+    ],
+    "tax_reduction_amount": 306,
+    "health_premium": [
+      {"over": 20000, "base": 0, "rate": 0.06, "max": 300},
+      {"over": 36000, "base": 300, "rate": 0.06, "max": 450},
+      {"over": 48000, "base": 450, "rate": 0.25, "max": 600},
+      {"over": 72000, "base": 600, "rate": 0.25, "max": 750},
+      {"over": 200000, "base": 750, "rate": 0.25, "max": 900}
+    ]
+  },
+  "quebec": {
+    "year": 2027,
+    "sources": [
+      "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTFR_RegimeImpot2027.pdf",
+      "https://www.revenuquebec.ca/documents/en/formulaires/tp/TP-1015.F-V%282027-01%29.pdf"
+    ],
+    "brackets": [
+      {"over": 0, "rate": 0.14},
+      {"over": 56055, "rate": 0.19},
+      {"over": 112105, "rate": 0.24},
+      {"over": 136410, "rate": 0.2575}
+    ],
+    "bpa": 19549,
+    "worker_deduction_rate": 0.06,
+    "worker_deduction_max": 1495
+  },
+  "cpp": {
+    "year": 2027,
+    "sources": [
+      "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+      "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html"
+    ],
+    "base_rate": 0.0475,
+    "first_additional_rate": 0.01,
+    "second_additional_rate": 0.04,
+    "basic_exemption": 3500,
+    "ympe": 76700,
+    "yampe": 87400
+  },
+  "qpp": {
+    "year": 2027,
+    "sources": [
+      "https://www.retraitequebec.gouv.qc.ca/fr/montants-prestations-et-donnees-base",
+      "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html"
+    ],
+    "base_rate": 0.053,
+    "first_additional_rate": 0.01,
+    "second_additional_rate": 0.04,
+    "basic_exemption": 3500,
+    "ympe": 76700,
+    "yampe": 87400
+  },
+  "ei": {
+    "year": 2027,
+    "sources": [
+      "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html"
+    ],
+    "rate": 0.0164,
+    "quebec_rate": 0.0129,
+    "max_insurable": 70800
+  },
+  "qpip": {
+    "year": 2027,
+    "sources": [
+      "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html"
+    ],
+    "rate": 0.0043,
+    "max_insurable": 106000
+  }
+}
